@@ -4,4 +4,5 @@ node_modules
 npm-debug.log
 
 # Rust
-*target/
+target/
+target-codex/

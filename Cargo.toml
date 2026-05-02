@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+
+members = [
+    # Chapter 2
+    "02_05/b/spawning_tasks_example",
+    
+    # Chapter 3
+    "03_03/b/mutex_example",
+    "03_05/b/semaphore_example",
+    "03_07/b/notify_example",
+    "03_09/b/barrier_example",
+    "03_11/b/rwlock_example",
+
+    # Channel examples
+    "04_01/b/oneshot_channel_example",
+    "04_01/b/mpsc_channel_example",
+    "04_01/b/watch_channel_example",
+    "04_01/b/broadcast_channel_example",
+]
